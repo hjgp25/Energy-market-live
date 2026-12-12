@@ -1,24 +1,24 @@
 {
   "source": "Baker Hughes Rig Count",
-  "report_date": "November 25, 2026",
-  "state_report_date": "November 25, 2026",
-  "basin_report_date": "November 25, 2026",
-  "fetched_at": "2026-12-11T09:48:00+00:00",
+  "report_date": "December 11, 2026",
+  "state_report_date": "December 11, 2026",
+  "basin_report_date": "December 11, 2026",
+  "fetched_at": "2026-12-12T10:12:23+00:00",
   "us": {
-    "count": 607,
-    "change": 0
+    "count": 608,
+    "change": 1
   },
   "canada": {
-    "count": 229,
-    "change": -2
+    "count": 244,
+    "change": 7
   },
   "drill_for": {
     "oil": {
-      "count": 470,
-      "change": 1
+      "count": 472,
+      "change": 2
     },
     "gas": {
-      "count": 127,
+      "count": 126,
       "change": -1
     },
     "miscellaneous": {
@@ -28,12 +28,12 @@
   },
   "trajectory": {
     "directional": {
-      "count": 47,
-      "change": -1
+      "count": 43,
+      "change": -3
     },
     "horizontal": {
-      "count": 535,
-      "change": 1
+      "count": 540,
+      "change": 3
     },
     "other": {
       "count": 3,
@@ -41,17 +41,17 @@
     },
     "vertical": {
       "count": 22,
-      "change": 0
+      "change": 1
     }
   },
   "location": {
     "land": {
-      "count": 592,
+      "count": 595,
       "change": 1
     },
     "offshore": {
-      "count": 14,
-      "change": -1
+      "count": 12,
+      "change": 0
     },
     "inland_waters": {
       "count": 1,
@@ -61,23 +61,23 @@
   "basins": [
     {
       "name": "Permian",
-      "count": 277,
+      "count": 278,
       "change": 0
     },
     {
       "name": "Other",
       "count": 105,
-      "change": 1
+      "change": 3
     },
     {
       "name": "Haynesville",
       "count": 54,
-      "change": -1
+      "change": 0
     },
     {
       "name": "Eagle Ford",
-      "count": 50,
-      "change": 0
+      "count": 49,
+      "change": -1
     },
     {
       "name": "Williston",
@@ -86,7 +86,7 @@
     },
     {
       "name": "Granite Wash",
-      "count": 23,
+      "count": 24,
       "change": 0
     },
     {
@@ -97,7 +97,7 @@
     {
       "name": "Cana Woodford",
       "count": 18,
-      "change": 0
+      "change": -1
     },
     {
       "name": "Utica",
@@ -124,26 +124,26 @@
     {
       "code": "TX",
       "name": "Texas",
-      "count": 278,
-      "change": 0
+      "count": 282,
+      "change": 1
     },
     {
       "code": "NM",
       "name": "New Mexico",
-      "count": 104,
-      "change": 1
+      "count": 102,
+      "change": -1
     },
     {
       "code": "OK",
       "name": "Oklahoma",
-      "count": 50,
+      "count": 53,
       "change": 1
     },
     {
       "code": "LA",
       "name": "Louisiana",
-      "count": 37,
-      "change": -2
+      "count": 34,
+      "change": 0
     },
     {
       "code": "ND",
@@ -152,16 +152,16 @@
       "change": 0
     },
     {
-      "code": "UT",
-      "name": "Utah",
-      "count": 19,
-      "change": 0
-    },
-    {
       "code": "WY",
       "name": "Wyoming",
       "count": 19,
-      "change": 0
+      "change": 1
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "count": 18,
+      "change": -1
     },
     {
       "code": "PA",
@@ -224,11 +224,11 @@
       "change": 0
     }
   ],
-  "official_report_url": "https://rigcount.bakerhughes.com/static-files/888e57d2-e273-46dc-a85b-312adf38e14b",
-  "previous_report_date": "November 20, 2026",
+  "official_report_url": "https://rigcount.bakerhughes.com/static-files/e5770c41-cf3f-4c41-afbf-c672776b82b2",
+  "previous_report_date": "December 4, 2026",
   "international": {
-    "last_count": "Oct 2026",
-    "count": 1111,
-    "change": -11
+    "last_count": "Nov 2026",
+    "count": 1131,
+    "change": 20
   }
 }
