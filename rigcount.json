@@ -1,25 +1,25 @@
 {
   "source": "Baker Hughes Rig Count",
-  "report_date": "December 23, 2026",
-  "state_report_date": "December 23, 2026",
-  "basin_report_date": "December 23, 2026",
-  "fetched_at": "2026-12-30T00:52:03+00:00",
+  "report_date": "December 30, 2026",
+  "state_report_date": "December 30, 2026",
+  "basin_report_date": "December 30, 2026",
+  "fetched_at": "2026-12-31T00:32:50+00:00",
   "us": {
     "count": 614,
-    "change": 2
+    "change": 0
   },
   "canada": {
-    "count": 160,
-    "change": -63
+    "count": 108,
+    "change": -52
   },
   "drill_for": {
     "oil": {
       "count": 477,
-      "change": 1
+      "change": 0
     },
     "gas": {
       "count": 127,
-      "change": 1
+      "change": 0
     },
     "miscellaneous": {
       "count": 10,
@@ -28,22 +28,22 @@
   },
   "trajectory": {
     "directional_horizontal": {
-      "count": 590,
-      "change": 1
+      "count": 589,
+      "change": -1
     },
     "other": {
-      "count": 3,
-      "change": 0
+      "count": 4,
+      "change": 1
     },
     "vertical": {
       "count": 21,
-      "change": 1
+      "change": 0
     }
   },
   "location": {
     "land": {
       "count": 601,
-      "change": 2
+      "change": 0
     },
     "offshore": {
       "count": 12,
@@ -58,17 +58,17 @@
     {
       "name": "Permian",
       "count": 280,
-      "change": 2
+      "change": 0
     },
     {
       "name": "Other",
       "count": 110,
-      "change": 1
+      "change": 0
     },
     {
       "name": "Haynesville",
-      "count": 53,
-      "change": 0
+      "count": 54,
+      "change": 1
     },
     {
       "name": "Eagle Ford",
@@ -83,7 +83,7 @@
     {
       "name": "Granite Wash",
       "count": 23,
-      "change": -1
+      "change": 0
     },
     {
       "name": "Marcellus",
@@ -102,8 +102,8 @@
     },
     {
       "name": "DJ-Niobrara",
-      "count": 9,
-      "change": 0
+      "count": 8,
+      "change": -1
     },
     {
       "name": "Barnett",
@@ -120,25 +120,25 @@
     {
       "code": "TX",
       "name": "Texas",
-      "count": 282,
-      "change": 0
+      "count": 284,
+      "change": 2
     },
     {
       "code": "NM",
       "name": "New Mexico",
-      "count": 103,
-      "change": 1
+      "count": 101,
+      "change": -2
     },
     {
       "code": "OK",
       "name": "Oklahoma",
       "count": 54,
-      "change": -1
+      "change": 0
     },
     {
       "code": "LA",
       "name": "Louisiana",
-      "count": 34,
+      "count": 35,
       "change": 1
     },
     {
@@ -151,7 +151,7 @@
       "code": "WY",
       "name": "Wyoming",
       "count": 21,
-      "change": 1
+      "change": 0
     },
     {
       "code": "UT",
@@ -174,8 +174,8 @@
     {
       "code": "CO",
       "name": "Colorado",
-      "count": 11,
-      "change": 0
+      "count": 10,
+      "change": -1
     },
     {
       "code": "OH",
@@ -220,8 +220,8 @@
       "change": 0
     }
   ],
-  "official_report_url": "https://rigcount.bakerhughes.com/static-files/98dcd9e8-a84f-4dfd-95ff-b169d43ca766",
-  "previous_report_date": "December 18, 2026",
+  "official_report_url": "https://rigcount.bakerhughes.com/static-files/3baf6a45-fd14-4f0a-b6e9-64940b9f492f",
+  "previous_report_date": "December 23, 2026",
   "international": {
     "last_count": "Nov 2026",
     "count": 1131,
